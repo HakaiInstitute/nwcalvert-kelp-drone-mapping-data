@@ -20,7 +20,7 @@ Reshitnyk, L., Guyn, A., & Holmes, K. (2026). Time series of surface kelp canopy
 
 ![Location map](docs/NWCalvert_location_map.png)
 
-*Kelp canopy mapped in any of the 18 surveys (2015–2026), northwest Calvert Island: giant kelp in red, bull kelp in yellow. Where the two species were mapped at the same place in different surveys, giant kelp is drawn on top. The dashed line is the combined area imaged by the 21 orthomosaics, smoothed for display. Coastline: Hakai Institute BC land layer (BC_Land_Hakai). The inset shows the location on the Central Coast. NAD83 / UTM zone 9N.*
+*Kelp canopy mapped in any of the 18 surveys (2015–2026), northwest Calvert Island: giant kelp in red, bull kelp in yellow. Where the two species were mapped at the same place in different surveys, giant kelp is drawn on top. The dashed line is the general survey area (the combined area imaged by the 21 orthomosaics, smoothed for display). Coastline: Hakai Institute BC land layer (BC_Land_Hakai). The inset shows the location on the Central Coast. NAD83 / UTM zone 9N.*
 
 ## Method
 
