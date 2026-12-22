@@ -8,7 +8,7 @@
 
 https://doi.org/10.21966/xhzt-2v65
 
-This data package contains a time series of surface canopy area of giant kelp, _Macrocystis pyrifera_, and bull kelp, _Nereocystis luetkeana_, derived from remotely piloted aerial system (RPAS, or drone) surveys of the outer coast of northwest Calvert Island, Central Coast, British Columbia, Canada. Surveys cover the coast from 7th Beach north to Choked Passage, including West Beach, North Beach and Crabapple Point. They were flown each summer from 2015 to 2019 and from 2021 to 2026; no drone survey of this area was flown in 2020. The kelp canopy is the portion of fronds, stipes and blades floating on the water surface. These data are collected by the Hakai Institute Habitat Mapping Program, which documents long-term trends in kelp forest dynamics and their drivers at local, regional and coast-wide scales in British Columbia.
+This data package contains a time series of surface canopy area of giant kelp, _Macrocystis pyrifera_, and bull kelp, _Nereocystis luetkeana_, derived from remotely piloted aerial system (RPAS, or drone) surveys of the outer coast of northwest Calvert Island, Central Coast, British Columbia, Canada. Surveys cover the coast from 7th Beach north to Choked Passage, including West Beach and North Beach. They were flown each summer from 2015 to 2019 and from 2021 to 2026; no drone survey of this area was flown in 2020. The kelp canopy is the portion of fronds, stipes and blades floating on the water surface. These data are collected by the Hakai Institute Habitat Mapping Program, which documents long-term trends in kelp forest dynamics and their drivers at local, regional and coast-wide scales in British Columbia.
 
 The area surveyed differed between years, so each orthomosaic outline is included. Canopy area should be compared between years only within the area imaged in both years.
 
@@ -24,7 +24,7 @@ Reshitnyk, L., Guyn, A., & Holmes, K. (2026). Time series of surface kelp canopy
 
 ## Method
 
-Drone surveys are flown in July or August at low tide and collect RGB (red-green-blue) imagery. NW Calvert is typically flown at 200 m altitude under a Special Flight Operations Certificate (SFOC) from Transport Canada. Imagery is processed into orthomosaics in Agisoft Metashape. The kelp delineation method changed over the series: VARI pixel classification with expert species assignment from 2015 to 2019, then the Hakai machine learning tool Habitat-Mapper (formerly Kelp-O-Matic) from 2021 onwards. The method and tool version for each survey are recorded in the `delin_meth` attribute. Areal data are classified to species level, and all outputs were reviewed by a trained analyst. Both layers are in NAD83 / BC Albers (EPSG:3005).
+Drone surveys were flown in July or August at low tide and collected RGB (red-green-blue) imagery. NW Calvert is typically flown at 200 m altitude under a Special Flight Operations Certificate (SFOC) from Transport Canada. Imagery is processed into orthomosaics in Agisoft Metashape. The kelp delineation method changed over the series: VARI pixel classification with expert species assignment from 2015 to 2019, then the Hakai machine learning tool Habitat-Mapper (formerly Kelp-O-Matic) from 2021 onwards. The method and tool version for each survey are recorded in the `delin_meth` attribute. Areal data are classified to species level, and all outputs were reviewed by a trained analyst. Both layers are in NAD83 / BC Albers (EPSG:3005).
 
 ## Reports
 
