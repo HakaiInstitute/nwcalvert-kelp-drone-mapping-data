@@ -15,7 +15,7 @@ The area surveyed differed between years, so each orthomosaic outline is include
 This data package is freely available to everyone, following the principles of equitable access and benefit sharing. However, we expect all data users to give attribution to the data providers (read our data license) and the use of these data should happen in the light of fair use, i.e.: 1) respect the data providers, and provide helpful feedback on data quality, and 2) communicate and/or collaborate with the providers if you are considering using this dataset for manuscripts or other forms of reporting.
 
 ```
-Reshitnyk, L., Guyn, A., & Holmes, K. (2026). Time series of surface kelp canopy area derived from remotely piloted aerial systems (RPAS, or drone) surveys, northwest Calvert Island, British Columbia (v1.0). Hakai Institute. https://doi.org/10.21966/xhzt-2v65
+Reshitnyk, L., Guyn, A., Tan, S.-H., & Holmes, K. (2026). Time series of surface kelp canopy area derived from remotely piloted aerial systems (RPAS, or drone) surveys, northwest Calvert Island, British Columbia (v1.0). Hakai Institute. https://doi.org/10.21966/xhzt-2v65
 ```
 
 ![Location map](docs/NWCalvert_location_map.png)

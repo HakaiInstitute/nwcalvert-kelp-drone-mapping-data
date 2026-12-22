@@ -1,7 +1,7 @@
 Variable name,Descriptive name,Variable description,Units or variable categories
 OBJECTID,Polygon ID,Unique ID from ArcGIS Pro,OID
 Shape,na,Geometry type,Polygon (single part)
-analyst,Analyst,Initials of the analyst(s) who did the delineation.,"SHT - Sen Huy Tan, LYR - Luba Yvanka Reshitnyk, AG - Alex Guyn, KRH - Keith Richard Holmes"
+analyst,Analyst,Initials of the analyst(s) who did the delineation.,"SHT - Sen-Huy Tan, LYR - Luba Yvanka Reshitnyk, AG - Alex Guyn, KRH - Keith Richard Holmes"
 cite,Citation,"List of authors, organizations for the citation of the data.",text
 conf,Confidence,Confidence of the analyst about classification of the polygons in the survey.,"Text. High, Medium-High, Medium"
 contact,Contact,Who to contact for data sharing.,text
