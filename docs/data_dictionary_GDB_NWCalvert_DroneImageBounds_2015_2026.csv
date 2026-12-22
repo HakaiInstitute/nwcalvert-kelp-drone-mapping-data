@@ -1,0 +1,11 @@
+Variable name,Descriptive name,Variable description,Units or variable categories
+OBJECTID,na,Unique ID from ArcGIS Pro,OID
+Shape,na,Geometry type,Polygon
+ke_filename,File Name,Name of the kelp shapefile delineated from this orthomosaic. Joins to ke_filename in NWCalvert_DroneKelpPolygons_2015_2026.,text
+img_date,Survey date,"img_date of the kelp survey this orthomosaic was used for, not necessarily the flight date of this orthomosaic.",YYYY-MM-DD
+mobe,MOBE,"Hakai MOBE ID of this orthomosaic, taken from its file name.",Alphanumeric code.
+img_file,Orthomosaic file name,File name of the source orthomosaic.,text
+data_ID,Dataset identification,Path of the source orthomosaic on the Hakai file server.,text
+area_m2,Imaged area,"Area of the orthomosaic's valid-data outline, traced at 1 m with parts and holes under 100 m2 removed.",meters squared
+Shape_Area,Area,Areal extent of polygon.,meters squared
+Shape_Length,Length,Perimeter length of the polygon feature.,meters

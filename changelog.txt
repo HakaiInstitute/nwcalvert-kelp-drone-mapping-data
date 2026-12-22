@@ -1,0 +1,13 @@
+# Changelog
+
+All notable changes to this project will be documented in this file.
+
+## [1.0] - 2026-12-21
+
+First release.
+
+### Added
+
+* NWCalvert_DroneKelpPolygons_2015_2026: 211,117 single-part kelp canopy polygons (16,693 Macrocystis pyrifera, 194,424 Nereocystis luetkeana) from 18 drone surveys of northwest Calvert Island, 2015-07-30 to 2026-07-19 (no 2020 survey). Built from the Hakai seagrass/kelp polygon database rows with DOI 10.21966/xhzt-2v65: each source shapefile reprojected to NAD83 / BC Albers (EPSG:3005), dissolved by species, split into single parts and joined to its survey attributes; geometry repaired in ArcGIS Pro.
+* NWCalvert_DroneImageBounds_2015_2026: valid-data outlines of the 21 source orthomosaics (two surveys used more than one orthomosaic), traced at 1 m.
+* Metadata report, data dictionaries and location map (docs/).
